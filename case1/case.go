@@ -1,5 +1,5 @@
 package case1
 
-func Case() {
-
+func Case(nums []int) int {
+	return 0
 }
