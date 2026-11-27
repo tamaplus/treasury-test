@@ -32,25 +32,25 @@ func main() {
 	log.Println("#### Case 1 ###")
 	res1 := case1.Case(arr)
 	log.Println(res1)
-	log.Println("#### End of Case 1 ### \n")
+	log.Printf("#### End of Case 1 ###\n\n")
 
 	log.Println("#### Case 2 ###")
 	res2, err2 := case2.Case(excludes, nums...)
 	log.Printf("%d, %v", res2, err2)
-	log.Println("#### End of Case 2 ### \n")
+	log.Printf("#### End of Case 2 ###\n\n")
 
 	log.Println("#### Case 3 ###")
 	res3 := case3.Case(numsA, numsB)
 	log.Println(res3)
-	log.Println("#### End of Case 3 ### \n")
+	log.Printf("#### End of Case 3 ###\n\n")
 
 	log.Println("#### Case 4 ###")
 	res4 := case4.Case(num4)
 	log.Println(res4)
-	log.Println("#### End of Case 4 ### \n")
+	log.Printf("#### End of Case 4 ###\n\n")
 
 	log.Println("#### Case 5 ###")
 	res5 := case5.Case(nums5...)
 	log.Println(res5)
-	log.Println("#### End of Case 5 ### \n")
+	log.Printf("#### End of Case 5 ###\n\n")
 }

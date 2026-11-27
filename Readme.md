@@ -9,6 +9,11 @@ All five solutions written on its own package by me **without any AI Assistance*
 go run .
 ```
 
+Run the tests:
+```bash
+go test ./...
+```
+
 ### Project structure
 ```
 .
