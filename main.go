@@ -2,12 +2,12 @@ package main
 
 import (
 	"log"
-	"treasury/case5"
+	"treasury/case1"
 )
 
 var (
 	// case1
-	arr = []int{-1, 1}
+	arr = []int{1, 2, 1, 6}
 
 	// case2
 	excludes = []int{0, 1, 0}
@@ -25,9 +25,10 @@ var (
 )
 
 func main() {
-	// log.Println("#### Case 1 ###")
-	// case1.Case(arr)
-	// log.Println("#### End of Case 1 ###")
+	log.Println("#### Case 1 ###")
+	res1 := case1.Case(arr)
+	log.Println(res1)
+	log.Println("#### End of Case 1 ###")
 
 	// log.Println("#### Case 2 ###")
 	// res2, err2 := case2.Case(excludes, nums...)
@@ -44,8 +45,8 @@ func main() {
 	// log.Println(res4)
 	// log.Println("#### End of Case 4 ###")
 
-	log.Println("#### Case 5 ###")
-	res5 := case5.Case(nums5...)
-	log.Println(res5)
-	log.Println("#### End of Case 5 ###")
+	// log.Println("#### Case 5 ###")
+	// res5 := case5.Case(nums5...)
+	// log.Println(res5)
+	// log.Println("#### End of Case 5 ###")
 }
